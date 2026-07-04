@@ -1,0 +1,2 @@
+PLAYLIST_URL=https://youtube.com/playlist?list=PLe6uecFqdHnYTuMyPeyfZMbat1_R0V1Kz
+YOUTUBE_API_KEY=AIzaSyCg8fvPxaHnUZCiIio1nwccNGoAV45MjT8
